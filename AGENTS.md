@@ -6,8 +6,8 @@ for *what* the app does. This file covers what you can't infer from the code.
 
 ## Commands
 
-`just` is the entrypoint, not make. `just build` `test` `lint` `run` `clean`
-`release`.
+`just` is the entrypoint, not make. `just build` `install` `test` `lint` `run`
+`clean` `release`.
 
 `just lint` currently fails: `go vet` objects to the unkeyed `ui.HelpItem`
 literals in `internal/model/help.go`. That is pre-existing — don't assume you

@@ -11,6 +11,10 @@ build:
 run: build
   ./bin/taco
 
+# Install taco into Go's bin directory (GOBIN, else GOPATH/bin)
+install:
+  go install ./cmd/taco
+
 # Run all tests
 test:
   go test ./... -v

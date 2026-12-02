@@ -15,8 +15,8 @@ Or build from source:
 ```bash
 git clone https://github.com/svellingen/md-taco.git
 cd md-taco
-just build
-# Binary at ./bin/taco
+just build    # binary at ./bin/taco
+just install  # or put it in Go's bin directory
 ```
 
 ## Quick Start
